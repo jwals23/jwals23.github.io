@@ -1,6 +1,10 @@
 list:
   - year: "2026"
     books:
+      - title: The Two Gentlemen of Verona
+        author: William Shakespeare
+        year: c. 1589
+    
       - title: A Sultan in Palermo
         author: Tariq Ali
         year: 2005
